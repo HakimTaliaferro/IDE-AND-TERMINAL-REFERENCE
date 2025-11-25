@@ -1,139 +1,181 @@
-IDE AND TERMINAL REFERENCE
-=============================
+# IDE and Terminal Reference
 
-1. TERMINAL BASICS
-------------------
-ls                          # List files
-ls -la                      # List all with details
-pwd                         # Show current directory
-cd <dir>                    # Change directory
-cd ..                       # Go up one level
-mkdir <name>                # Create directory
-rm <file>                   # Delete file
-rm -rf <dir>                # Delete directory recursively
-cp <src> <dest>             # Copy file or directory (-r for folders)
-mv <src> <dest>             # Move or rename file or folder
+![Made with Bash](https://img.shields.io/badge/Made%20with-Bash-121212?logo=gnubash&logoColor=white)
+![Made for Developers](https://img.shields.io/badge/Developer%20Toolkit-Resource-blueviolet)
+![Status-Stable](https://img.shields.io/badge/Status-Stable-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
+![Bash](https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnu-bash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Reference-F7DF1E?logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-Reference-3776AB?logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Guide-339933?logo=node.js&logoColor=white)
+![npm](https://img.shields.io/badge/npm-Commands-CB3837?logo=npm&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-Supported-F69220?logo=pnpm&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-Supported-000000?logo=bun&logoColor=white)
+![VS Code](https://img.shields.io/badge/Editor-VS%20Code-007ACC?logo=visual-studio-code&logoColor=white)
+![Cursor](https://img.shields.io/badge/Editor-Cursor-000000?logo=cursor&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-CLI-FFCA28?logo=firebase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-Commands-2496ED?logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-CLI-FF9900?logo=amazon-aws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/GCloud-CLI-4285F4?logo=google-cloud&logoColor=white)
 
-2. FILE VIEWING AND EDITING
----------------------------
-cat <file>                  # Print file
-less <file>                 # View with scrolling
-head <file>                 # First 10 lines
-tail <file>                 # Last 10 lines
-tail -f <file>              # Follow logs
-nano <file>                 # Edit file
-vim <file>                  # Edit with vim
+A complete, developer-focused reference sheet covering essential terminal commands, Git workflow, project tooling, packaging, Docker, cloud CLIs, and IDE integrations. Designed for daily use inside VS Code, Cursor, or any terminal-driven environment.
 
-3. SEARCH AND FIND
-------------------
-find . -name "*.txt"        # Find by pattern
-grep "text" <file>          # Search text in file
-grep -R "text" .            # Recursive search
-which <command>             # Find command path
+---
 
-4. PERMISSIONS
---------------
-chmod +x <file>             # Make executable
-chmod 755 <file>            # Common exec permission
-chown user:group <file>     # Change ownership
+## 1. Terminal Basics
+```
+ls
+ls -la
+pwd
+cd <dir>
+cd ..
+mkdir <name>
+rm <file>
+rm -rf <dir>
+cp <src> <dest>
+mv <src> <dest>
+```
 
-5. PROCESS MANAGEMENT
----------------------
-ps aux                      # List processes
-top                         # Live process view
-kill <pid>                  # Kill process by ID
-killall <name>              # Kill processes by name
+## 2. File Viewing and Editing
+```
+cat <file>
+less <file>
+head <file>
+tail <file>
+tail -f <file>
+nano <file>
+vim <file>
+```
 
-6. NETWORK UTILITIES
---------------------
-curl <url>                  # HTTP request
-curl -I <url>               # Header request
-wget <url>                  # Download file
-ping <host>                 # Test connection
+## 3. Search and Find
+```
+find . -name "*.txt"
+grep "text" <file>
+grep -R "text" .
+which <command>
+```
 
-7. SYSTEM INFORMATION
----------------------
-whoami                      # Current user
-date                        # Current date/time
-df -h                       # Disk usage
-du -sh <dir>                # Folder size
-free -h                     # Memory usage
-uname -a                    # System info
-uptime                      # Load and uptime
+## 4. Permissions
+```
+chmod +x <file>
+chmod 755 <file>
+chown user:group <file>
+```
 
-8. GIT WORKFLOW (ESSENTIAL FOR IDES)
-------------------------------------
-git status                  # Show changes
-git add .                   # Stage all
-git commit -m "message"     # Commit
-git push                    # Push changes
-git pull                    # Pull latest
-git clone <repo>            # Clone repository
-git checkout -b <branch>    # Create/switch branch
-git merge <branch>          # Merge branch
-git log --oneline           # Compact history
+## 5. Process Management
+```
+ps aux
+top
+kill <pid>
+killall <name>
+```
 
-9. NODE AND JAVASCRIPT PROJECTS
--------------------------------
-node -v                     # Node version
-npm -v                      # NPM version
-npm install                 # Install dependencies
-npm install <pkg>           # Install single package
-npm run dev                 # Start dev server
-npm run build               # Build project
-npm run start               # Start production server
-npx <tool>                  # Run local tool
-pnpm install                # PNPM install
-bun install                 # Bun install
+## 6. Network Utilities
+```
+curl <url>
+curl -I <url>
+wget <url>
+ping <host>
+```
 
-10. FRAMEWORK AND TOOLING COMMANDS
-----------------------------------
-npx create-react-app <dir>  # Create React app
-npm create vite@latest      # Create Vite project
-npx create-next-app@latest  # Create Next.js app
-npx expo init <project>     # Create Expo app
+## 7. System Information
+```
+whoami
+date
+df -h
+du -sh <dir>
+free -h
+uname -a
+uptime
+```
 
-11. PYTHON AND VIRTUAL ENVIRONMENTS
------------------------------------
-python3 <file.py>           # Run Python script
-pip install <pkg>           # Install package
-python3 -m venv venv        # Create virtual env
-source venv/bin/activate    # Activate env
-deactivate                  # Deactivate env
+## 8. Git Workflow (Essential for IDEs)
+```
+git status
+git add .
+git commit -m "message"
+git push
+git pull
+git clone <repo>
+git checkout -b <branch>
+git merge <branch>
+git log --oneline
+```
 
-12. PACKAGE MANAGEMENT (SYSTEM)
--------------------------------
-brew install <pkg>          # macOS Homebrew
-brew update                 # Update Homebrew
-apt-get install <pkg>       # Debian/Ubuntu
-apt-get update              # Update packages
+## 9. Node and JavaScript Projects
+```
+node -v
+npm -v
+npm install
+npm install <pkg>
+npm run dev
+npm run build
+npm run start
+npx <tool>
+pnpm install
+bun install
+```
 
-13. ARCHIVES AND COMPRESSION
-----------------------------
-tar -czvf file.tar.gz <dir> # Create tar.gz
-tar -xzvf file.tar.gz       # Extract tar.gz
-zip -r file.zip <dir>       # Zip folder
-unzip file.zip              # Unzip file
+## 10. Framework and Tooling Commands
+```
+npx create-react-app <dir>
+npm create vite@latest
+npx create-next-app@latest
+npx expo init <project>
+```
 
-14. DOCKER BASICS
------------------
-docker ps                   # List running containers
-docker images               # List images
-docker build -t <name> .    # Build image
-docker run <image>          # Run container
-docker stop <id>            # Stop container
-docker rm <id>              # Remove container
+## 11. Python and Virtual Environments
+```
+python3 <file.py>
+pip install <pkg>
+python3 -m venv venv
+source venv/bin/activate
+deactivate
+```
 
-15. FIREBASE AND CLOUD CLI TOOLS
---------------------------------
-firebase login              # Log in
-firebase init               # Init project
-firebase deploy             # Deploy project
-gcloud version              # Check gcloud
-aws --version               # Check AWS CLI
+## 12. Package Management (System)
+```
+brew install <pkg>
+brew update
+apt-get install <pkg>
+apt-get update
+```
 
-16. IDE INTEGRATION COMMANDS
-----------------------------
-code .                      # Open VS Code in current folder
-cursor .                    # Open Cursor IDE in folder
-open <file>                 # Open file on macOS
+## 13. Archives and Compression
+```
+tar -czvf file.tar.gz <dir>
+tar -xzvf file.tar.gz
+zip -r file.zip <dir>
+unzip file.zip
+```
+
+## 14. Docker Basics
+```
+docker ps
+docker images
+docker build -t <name> .
+docker run <image>
+docker stop <id>
+docker rm <id>
+```
+
+## 15. Firebase and Cloud CLI Tools
+```
+firebase login
+firebase init
+firebase deploy
+gcloud version
+aws --version
+```
+
+## 16. IDE Integration Commands
+```
+code .
+cursor .
+open <file>
+```
+
+---
+
+## License
+This reference is provided for general use and can be freely included in any developer toolkit or repository.
